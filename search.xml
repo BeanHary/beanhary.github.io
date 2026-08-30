@@ -4540,4 +4540,71 @@ E --&gt; |缓存|I&#123;里世界&#125;
         <tag>Galgame</tag>
       </tags>
   </entry>
+  <entry>
+    <title>那就是主包！</title>
+    <url>/2026/07/12/%E6%88%91%E4%B9%9F%E8%A6%81%E5%BD%93%E4%B8%BB%E5%8C%85%E5%90%97%EF%BC%9F/</url>
+    <content><![CDATA[<p><img src="https://files.seeusercontent.com/2026/07/12/2eLd/go2.jpg" alt="go2"></p>
+<hr>
+<span id="more"></span>
+<h1 id="二手Insta360-GO2-355元"><a href="#二手Insta360-GO2-355元" class="headerlink" title="二手Insta360 GO2 355元"></a>二手Insta360 GO2 355元</h1><p>　　我做梦都没想过自己会买个相机。</p>
+<p>　　在买go2之前，我是个连gopro都没听说过的小白，对影石这个牌子的了解也仅仅停留在“听说过”。毕竟我一不搞精装朋友圈，二不是摄影/极限运动发烧友，连用的手机都从不考虑拍照性能。</p>
+<p>　　在某个与此完全无关的视频评论区，我看到有人提到了影石的go系列。出于好奇，我随手搜了一下——没辙，太漂亮了。</p>
+<p>　　这种小巧的流线美我完全无法抵抗。</p>
+<p>　　尽管是二手的，但盼到货的心情是真实而当下的，对现代电子产品的期望曲线大抵如此：从发货的那一天起开始不断攀升，直到拆箱掏出玩具的那一刻达到峰值，最后随着使用时长的增加逐渐回归到一定的水平。</p>
+<p>　　我对摄影画质一窍不通，所以只说几个日常使用的痛点：</p>
+<ul>
+<li>续航短。可能也有二手电池老化的原因。</li>
+<li>发热严重。出大太阳的天气（尤其是广东的夏天！）本就热，配合这小家伙的发热真的能隔着一层T恤导热到磁吸挂坠上，把你的胸毛都烫掉一层TT。</li>
+<li>蓝牙连接慢。go2拍摄的画面只能通过手机APP预览，这不算什么——go3牺牲重量，多增加一块屏幕却没有优化续航和发热反而打消了我购买的念头——但它的蓝牙连接实在算不上丝滑，常常得等上1~2分钟。</li>
+</ul>
+<p>　　但总体来说，我还是很满意的。因为……因为很漂亮嘛，跟工艺品一样。拇指相机这种产品还是比较偏富哥玩具，不适合穷人冲，但收一个二手玩玩还不错。</p>
+<p>　　我收的这个成色不太好，表面有黑斑。或许是前任买来新鲜劲过了就把它扔笔筒吃灰了，久之，被污染了，被闲鱼的倒狗低价收了再倒卖给我的==。</p>
+<p>　　回到最初的问题，我一不拍照的人买它干什么呢？</p>
+<p>　　玩呗。先玩着吧：</p>
+<p>　　<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=116826281346734&bvid=BV1sgTK6LEDA&cid=39473514650&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe></p>
+]]></content>
+      <tags>
+        <tag>硬件数码</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>江恬生日倒计时</title>
+    <url>/2026/09/01/%E6%B1%9F-%E5%80%92%E8%AE%A1%E6%97%B6%20/</url>
+    <content><![CDATA[<!-- markdownlint-disable MD039 MD033 -->
+<div style="text-align: center; padding: 15px; background: #fffaf0; border-radius: 8px;">
+    <p style="font-size: 1.2em; color: #ffb300;">🎂 距离九一还有：</p>
+    <div id="days-count" style="font-size: 2em; color: #ff8c00; font-weight: bold;"></div>
+
+
+<script>
+(function() {
+    function calculateDays() {
+        const currentYear = new Date().getFullYear();
+        const targetDate = new Date(currentYear, 8, 1); 
+        const today = new Date();
+
+        targetDate.setHours(0, 0, 0, 0);
+        today.setHours(0, 0, 0, 0);
+
+        const diff = targetDate - today;
+        const days = Math.ceil(diff / (1000 * 60 * 60 * 24));
+
+        if(days === 0) {
+            document.getElementById('days-count').textContent = "蛋糕是个谎言！";
+        } else if(days > 0) {
+            document.getElementById('days-count').textContent = `${days} 天`;
+        } else {
+            document.getElementById('days-count').textContent = "我要上学校～天天不迟到♪";
+        }
+    }
+    calculateDays();
+    setInterval(calculateDays, 1000 * 60 * 60); 
+})();
+</script>
+
+]]></content>
+      <tags>
+        <tag>Love-ChuChu</tag>
+      </tags>
+  </entry>
 </search>
